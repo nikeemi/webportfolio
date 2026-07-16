@@ -28,7 +28,7 @@
 		<nav id="navbar" class="navbar navbar-expand-lg">
 	  	<div class="container-fluid">
 
-	    	<a class="navbar-brand mx-3" href="#">NikeeMI</a>
+	    	<a class="navbar-brand mx-3" href="#Landing">NikeeMI</a>
 	    
 	    	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
 	    	      <span class="navbar-toggler-icon"></span>
@@ -36,9 +36,9 @@
 	    	    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
 	    	      <div class="navbar-nav ms-auto">
 	       
-	        <a class="nav-link" href="#">Projects</a>
-	        <a class="nav-link" href="#">Tools</a>
-	        <a class="nav-link" href="#">Contact</a>      
+	        <a class="nav-link" href="#projects">Projects</a>
+	        <a class="nav-link" href="#tools">Tools</a>
+	        <a class="nav-link" href="#contact">Contact</a>      
 	      </div>
 	    </div>
 	  </div>
@@ -60,13 +60,15 @@
                     <p>An aspiring developer from humble beginnings, driven by a deep curiosity for technology and a relentless willingness to learn. Every line of code is an opportunity to solve a new problem, and every challenge is a step toward growth.</p>
                 </figcaption>
             </div>
-            </section>
+    </section>
 <!--Main Section End-->
 
 <!--My Project Section Start-->
 <section id="projects" class="container my-5">
 	<div class="row">
-
+		<div class="text-center pb-3">
+		<h2>My Projects</h2>
+		</div>
 		<!--Card1-->
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="p-5 border h-100">
@@ -159,12 +161,12 @@
 <!--My Project Section End-->
 
 <!--Tools Section Start-->
-<section id="tools" class="container text-center py-5">
+<section id="tools" class="container text-center py-3 mb-5">
 		<div class="tools row justify-content-center">
 			<div class="col-12">
-			<h1>Tools</h1>
-			<h2 class="mb-5">CORE TOOLS</h2>
-			<div class="tool-images col-12 d-flex justify-content-center align-items-center">
+			<h2 class="p-2">Tools</h2>
+			<h3 class="p-3 mb-5">CORE TOOLS</h3>
+			<div class="tool-images col-12 d-flex justify-content-center align-items-center mb-5">
 				<img class="tool-img mx-3" src="./images/html.png">
 				<img class="tool-img mx-3" src="./images/bootstrap.png">
 				<img class="tool-img mx-3" src="./images/js.png">
@@ -176,9 +178,29 @@
 <!--Tools Section End-->
 
 <!--Contact Section Start-->
-<div id="contact" class="container text-center py-5" >
-	<div class="justify-content-center align-items-center p-5">
+<Section id="contact" class="container text-center py-3 my-3" >
+	<div class="justify-content-center align-items-center p-3">
 	<h2>Contact Us</h2>
+
+	<div class="row justify-content-center align-items-stretch">
+
+	        <!-- Map Column (Left Side) Start-->
+	        <div class="col-lg-6 mb-4 mb-lg-0 mx-auto">
+	            <div class="h-100 rounded overflow-hidden" style="min-height: 400px; border: 1px solid #334155;">
+	                <iframe 
+	                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3864.375545059364!2d120.97781900000001!3d14.405501800000012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397d22d15880463%3A0x75bb8974052f85e3!2sJollibee%20Molino!5e0!3m2!1sen!2sph!4v1784197897529!5m2!1sen!2sph"
+	                    width="100%" 
+	                    height="100%" 
+	                    style="border:0; min-height: 400px;" 
+	                    allowfullscreen="" 
+	                    loading="lazy" 
+	                    referrerpolicy="no-referrer-when-downgrade">
+	                </iframe>
+	            </div>
+	        </div>
+ 			<!-- Map Column (Left Side) End-->
+
+ 			<!-- Form Column (Right Side) Start-->
 		<div class="col-md-4 mt-md-3 mx-auto" id="form-col">
 			<form class="p-3 rounded">
 
@@ -200,9 +222,8 @@
   			</div>
 		</div>	
 	</div>
-</div>
-
-
+</Section>
+<!-- Form Column (Right Side) End-->
 <!--Contact Section End-->
 
 	

@@ -25,16 +25,17 @@ a {
   transition: color var(--transition-speed) ease;
 }
 
-/* ==========================================================================
-   2. Navbar Customization
-   ========================================================================== */
+section {
+  scroll-margin-top: 80px;
+}
+
+/*Navbar Customization*/
 #navbar {
   background-color: #402e32 !important; /* Semi-transparent */
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border-color);
-  padding: 1rem 0;
+  border-bottom: 0.5px solid var(--border-color);
+  padding: 0.5rem;
   position: sticky;
-  top: 0;
   z-index: 1000;
 }
 
@@ -48,13 +49,12 @@ a {
 #navbar .nav-link {
   color: var(--text-muted) !important;
   font-weight: 500;
-  padding: 0.5rem 1.25rem !important;
-  transition: color var(--transition-speed) ease;
+  padding: 0.5rem 1rem !important;
 }
 
 #navbar .nav-link:hover,
 #navbar .nav-link:focus {
-  color: var(--primary-color) !important;
+
 }
 
 /* Custom hamburger menu toggle */
@@ -66,19 +66,18 @@ a {
   filter: invert(1); /* Ensures visibility on dark bg */
 }
 
-/* ==========================================================================
-   3. Landing / Hero Section
-   ========================================================================== */
+/* Landing Section */
 #Landing {
-  min-height: calc(85vh - 76px);
+  min-height: calc(50vh - 50px);
   display: flex;
   align-items: center;
-  padding: 4rem 0;
+  padding: 4rem;
+
 }
 
 .sample-image {
   max-width: 380px;
-  margin: 0 auto;
+  margin: auto;
   border-radius: 50%;
   padding: 10px;
   background: #471600;
@@ -103,19 +102,17 @@ a {
 #figcaption h3 {
   font-size: 1.5rem;
   font-weight: 600;
-  color: #c2805e;
+  color: #54433b;
   margin-bottom: 1.5rem;
 }
 
 #figcaption p {
-  color: #c2805e;
+  color: #54433b;
   line-height: 1.8;
   font-size: 1.1rem;
 }
 
-/* ==========================================================================
-   4. Projects Section (Cards)
-   ========================================================================== */
+/* Projects Section (Cards)*/
 #projects .border {
   background-color: #de998b;
   border: 1px solid var(--border-color) !important;
@@ -127,9 +124,15 @@ a {
 #projects .border:hover {
   transform: translateY(-8px);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
-  border-color: var(--primary-color) !important;
+  border-color: #54433a !important;
 }
+#projects h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: #402e32;
 
+}
 #projects h3 {
   font-size: 1.3rem;
   font-weight: 700;
@@ -140,22 +143,23 @@ a {
 #projects p {
   color: #402e32;
   font-size: 0.95rem;
-  line-height: 1.6;
 }
 
-/* ==========================================================================
-   5. Tools Section
-   ========================================================================== */
-#tools h1 {
-  font-size: 2.5rem;
-  font-weight: 800;
-  margin-bottom: 0.5rem;
+/* Tools Section */
+#tools {
+  background-color: #fff5ec;
 }
 
 #tools h2 {
-  font-size: 2rem;
-  letter-spacing: 2px;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
   color: #402e32;
+}
+
+#tools h3 {
+  font-size: 2.5rem;
+  color: #54433b;
 }
 
 .tool-img {
@@ -172,13 +176,17 @@ a {
   filter: grayscale(0%) brightness(1);
 }
 
-/* ==========================================================================
-   6. Contact Section & Forms
-   ========================================================================== */
+/* Contact Section & Forms*/
+
+#contact {
+  background-color: #dc743c ;
+
+}
 #contact h2 {
   font-size: 2.5rem;
   font-weight: 800;
   margin-bottom: 2rem;
+  color: #402e32;
 }
 
 #form-col form {
