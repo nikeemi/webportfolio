@@ -121,6 +121,12 @@ section {
               box-shadow var(--transition-speed) ease;
 }
 
+.project-img-container {
+   height: 180px;         
+    border-radius: 4px;
+    width: 100%;
+ }
+
 #projects .border:hover {
   transform: translateY(-8px);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
@@ -177,6 +183,12 @@ section {
 }
 
 /* Contact Section & Forms*/
+
+#map {
+  in-height: 400px; border: 1px solid #334155;
+  border: 0; min-height: 400px;
+}
+}
 
 #contact {
   background-color: #dc743c ;
